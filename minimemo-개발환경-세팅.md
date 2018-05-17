@@ -39,6 +39,13 @@
     ```
     클라우드IDE 환경에서는 이렇게 `firebase serve -p 8080 -o 0.0.0.0`
 
+6. webpack 설치
+    ```
+    ~/minimemo/public $ npm i -g webpack
+    ~/minimemo/public $ npm i -g webpack-cli
+    ```
+
+
 <br>
 
 하지만,
