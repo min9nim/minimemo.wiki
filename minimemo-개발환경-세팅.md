@@ -6,30 +6,29 @@
     ```
 
 2. 로그인
-```
-~ $ firebase login
-```
-cloud9 과 같은 클라우드IDE에서 로그인을 해야 하는 경우에는  `firebase login --no-localhost`
+    ```
+    ~ $ firebase login
+    ```
+    cloud9 과 같은 클라우드IDE에서 로그인을 해야 하는 경우에는  `firebase login --no-localhost`
 
 3. 프로젝트 폴더 생성 후 해당 폴더에서 minimemo 다운로드
-```
-~ $ mkdir minimemo
-~ $ cd minimemo
-~/minimemo $ git clone https://github.com/min9nim/minimemo.git public
-```
+    ```
+    ~ $ mkdir minimemo
+    ~ $ cd minimemo
+    ~/minimemo $ git clone https://github.com/min9nim/minimemo.git public
+    ```
 
 
 4. 프로젝트 폴더에서 파이어베이스 초기화
-```
-~/minimemo $ firebase init
-```
-아래와 같이 prompted 질문에 답
-> 1. Hosting 선택
-> 2. 파이어베이스 프로젝트(minimemo) 선택
-> 3. public
-> 4. rewrite all? no
-> 5. 404.html overwrite? no
-> 6. index.html overwrite? no
+    ```
+    ~/minimemo $ firebase init
+    ```
+    아래와 같이 prompted 질문에 답)
+    1. Hosting 선택
+    2. 파이어베이스 프로젝트(minimemo) 선택
+
+
+
 
 5. 파이어베이스 서비스 시작
 ```
