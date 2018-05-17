@@ -1,0 +1,43 @@
+
+
+설치를 하려면 먼저 해당 파이어베이스 프로젝트가 생성되어 있어야 한다
+
+1. 파이어베이스 CLI도구 설치
+```
+~ $ npm install -g firebase-tools
+```
+
+2. 로그인
+```
+~ $ firebase login
+```
+cloud9 과 같은 클라우드IDE에서 로그인을 해야 하는 경우에는  `firebase login --no-localhost`
+
+3. 프로젝트 폴더 생성 후 해당 폴더에서 minimemo 다운로드
+```
+~ $ mkdir minimemo
+~ $ cd minimemo
+~/minimemo $ git clone https://github.com/min9nim/minimemo.git public
+```
+
+
+4. 프로젝트 폴더에서 파이어베이스 초기화
+```
+~/minimemo $ firebase init
+```
+아래와 같이 prompted 질문에 답
+> 1. Hosting 선택
+> 2. 파이어베이스 프로젝트(minimemo) 선택
+> 3. public
+> 4. rewrite all? no
+> 5. 404.html overwrite? no
+> 6. index.html overwrite? no
+
+5. 파이어베이스 서비스 시작
+```
+~/minimemo $ firebase serve
+```
+클라우드IDE 환경에서는 이렇게 `firebase serve -p 8080 -o 0.0.0.0`
+
+
+
