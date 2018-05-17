@@ -26,14 +26,19 @@
     아래와 같이 prompted 질문에 답)
     1. Hosting 선택
     2. 파이어베이스 프로젝트(minimemo) 선택
-
+    3. public
+    4. rewrite all? no
+    5. 404.html overwrite? no
+    6. index.html overwrite? no
 
 
 
 5. 파이어베이스 서비스 시작
-```
-~/minimemo $ firebase serve
-```
-클라우드IDE 환경에서는 이렇게 `firebase serve -p 8080 -o 0.0.0.0`
+    ```
+    ~/minimemo $ firebase serve
+    ```
+    클라우드IDE 환경에서는 이렇게 `firebase serve -p 8080 -o 0.0.0.0`
 
-하지만, c9 환경에서는 파이어베이스 로그인이 불가함(파이어베이스가 임의의 도메인은 지원하지 않음)
+
+하지만,
+c9 환경에서는 파이어베이스 로그인이 불가함(파이어베이스가 임의의 도메인은 지원하지 않음)
