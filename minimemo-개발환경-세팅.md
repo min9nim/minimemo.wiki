@@ -41,8 +41,8 @@
 
 6. webpack 설치
     ```
-    ~/minimemo/public $ npm i -g webpack
-    ~/minimemo/public $ npm i -g webpack-cli
+    ~/minimemo/public $ npm init
+    ~/minimemo/public $ npm i --save-dev webpack webpack-dev
     ```
 
 
