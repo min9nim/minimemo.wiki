@@ -32,18 +32,23 @@
     6. index.html overwrite? no
 
 
+5. webpack 디펜던시모듈 설치
+    ```
+    ~/minimemo/public $ npm install    
+    ```
 
-5. 파이어베이스 서비스 시작
+
+6. 파이어베이스 서비스 시작
     ```
     ~/minimemo $ firebase serve
     ```
     클라우드IDE 환경에서는 이렇게 `firebase serve -p 8080 -o 0.0.0.0`
 
-6. webpack 디펜던시모듈 설치
-    ```
-    ~/minimemo/public $ npm install
-    ```
 
+7. webpack 시작
+    ```
+    ~/minimemo/public $ webpack
+    ```
 
 <br>
 
