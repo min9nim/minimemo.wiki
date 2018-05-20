@@ -39,10 +39,9 @@
     ```
     클라우드IDE 환경에서는 이렇게 `firebase serve -p 8080 -o 0.0.0.0`
 
-6. webpack 설치
+6. webpack 디펜던시모듈 설치
     ```
-    ~/minimemo/public $ npm init
-    ~/minimemo/public $ npm i --save-dev webpack webpack-dev
+    ~/minimemo/public $ npm install
     ```
 
 
