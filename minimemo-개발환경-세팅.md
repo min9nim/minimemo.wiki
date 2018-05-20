@@ -38,7 +38,7 @@
     ```
 
 
-6. 파이어베이스 서비스 시작
+6. minimemo 로컬서버 시작
     ```
     ~/minimemo $ firebase serve
     ```
