@@ -58,6 +58,7 @@
 
 5. webpack 디펜던시모듈 설치
     ```
+    ~/minimemo $ cd public
     ~/minimemo/public $ npm install    
     ```
 
