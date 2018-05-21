@@ -70,7 +70,7 @@
     클라우드IDE 환경에서는 이렇게 `firebase serve -p 8080 -o 0.0.0.0`
 
 
-7. webpack 시작
+7. 새로운 터미널 열고 webpack 시작
     ```
     ~/minimemo/public $ webpack
     ```
