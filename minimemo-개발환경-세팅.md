@@ -24,6 +24,14 @@
     ~/minimemo $ firebase init
     ```
     아래와 같이 prompted 질문에 답)
+    ```console
+    ? What do you want to use as your public directory? public
+    ? Configure as a single-page app (rewrite all urls to /index.html)? No
+    ? File public/404.html already exists. Overwrite? No
+    i  Skipping write of public/404.html
+    ? File public/index.html already exists. Overwrite? No
+    ```
+
     1. Hosting 선택
     2. 파이어베이스 프로젝트(minimemo) 선택
     3. public
