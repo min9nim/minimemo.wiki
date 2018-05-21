@@ -25,6 +25,28 @@
     ```
     아래와 같이 prompted 질문에 답)
     ```console
+    ? Which Firebase CLI features do you want to setup for this folder? Press Space to select featu
+    res, then Enter to confirm your choices. 
+     ◯ Database: Deploy Firebase Realtime Database Rules
+     ◯ Firestore: Deploy rules and create indexes for Firestore
+     ◯ Functions: Configure and deploy Cloud Functions
+    ❯◉ Hosting: Configure and deploy Firebase Hosting sites
+     ◯ Storage: Deploy Cloud Storage security rules
+
+
+     
+    === Project Setup
+    First, let's associate this project directory with a Firebase project.
+    You can create multiple project aliases by running firebase use --add, 
+    but for now we'll just set up a default project.
+
+    ? Select a default Firebase project for this directory: 
+      [don't setup a default project] 
+    ❯ minimemo (minimemo-xxxxx) 
+      [create a new project] 
+
+
+    
     ? What do you want to use as your public directory? public
     ? Configure as a single-page app (rewrite all urls to /index.html)? No
     ? File public/404.html already exists. Overwrite? No
@@ -32,12 +54,6 @@
     ? File public/index.html already exists. Overwrite? No
     ```
 
-    1. Hosting 선택
-    2. 파이어베이스 프로젝트(minimemo) 선택
-    3. public
-    4. rewrite all? no
-    5. 404.html overwrite? no
-    6. index.html overwrite? no
 
 
 5. webpack 디펜던시모듈 설치
